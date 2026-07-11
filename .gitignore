@@ -1,0 +1,22 @@
+# Secrets — NE JAMAIS publier sur GitHub !
+.streamlit/secrets.toml
+
+# Fichiers generés automatiquement (recrees par ingest.py au demarrage)
+knowledge_base.json
+tfidf_index.json
+
+# Ancienne base ChromaDB (plus utilisee)
+chroma_db/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# Systeme
+.DS_Store
+Thumbs.db

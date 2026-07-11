@@ -1,0 +1,99 @@
+CHOLÉRA ET MALADIES LIÉES À L'HYGIÈNE AU BURKINA FASO
+=======================================================
+
+LE CHOLÉRA
+----------
+DÉFINITION
+Le choléra est une infection intestinale aiguë causée par la bactérie Vibrio cholerae, transmise par l'eau ou les aliments contaminés par des matières fécales. Il peut provoquer des épidémies foudroyantes, notamment en saison des pluies au Burkina Faso.
+
+SYMPTÔMES DU CHOLÉRA
+- Diarrhée aqueuse très abondante, soudaine, indolore (aspect "eau de riz")
+- Vomissements répétés
+- Déshydratation rapide et sévère : yeux enfoncés, bouche sèche, peau qui reste pliée
+- Crampes musculaires
+- Pouls faible, tension artérielle basse
+- Sans traitement, décès possible en quelques heures par déshydratation
+
+CHOLÉRA — SIGNES D'URGENCE ABSOLUE
+Si ces signes apparaissent → aller IMMÉDIATEMENT au centre de santé :
+- Diarrhée liquide intense + vomissements simultanés
+- Soif intense, yeux très enfoncés
+- Peau qui reste pliée après pincement
+- Faiblesse extrême, pouls faible
+
+TRAITEMENT DU CHOLÉRA
+1. Réhydratation orale (SRO) : boire abondamment des sels de réhydratation orale
+   - Recette maison : 1 litre d'eau + 6 cuillères à café de sucre + 1/2 cuillère à café de sel
+   - Donner après chaque selle liquide
+2. Réhydratation intraveineuse (IV) en milieu hospitalier pour les cas sévères
+3. Antibiotiques sur prescription médicale (doxycycline, azithromycine)
+4. Isolement du patient pour éviter la contagion
+
+PRÉVENTION DU CHOLÉRA
+- Boire uniquement de l'eau traitée (bouillie, chlorée, filtrée)
+- Se laver les mains à l'eau et au savon : avant de manger, après les toilettes, après avoir touché un malade
+- Cuire complètement les aliments (surtout les fruits de mer, les légumes crus)
+- Couvrir les aliments pour éviter les mouches
+- Utiliser des latrines ou WC — jamais déféquer à l'air libre près des sources d'eau
+- Désinfecter les surfaces avec de l'eau de Javel
+
+FIÈVRE TYPHOÏDE
+---------------
+La typhoïde est causée par la bactérie Salmonella typhi, transmise par l'eau et les aliments contaminés.
+
+SYMPTÔMES
+- Fièvre progressive montant par paliers (jusqu'à 40°C)
+- Maux de tête intenses et persistants
+- Douleurs abdominales, constipation puis diarrhée
+- Langue blanche (enduite), pouls lent par rapport à la fièvre
+- Éruption cutanée (taches rosées) sur le ventre
+
+TRAITEMENT : antibiotiques sur prescription médicale (ciprofloxacine, azithromycine)
+PRÉVENTION : mêmes règles que pour le choléra + vaccination antityphoïde (recommandée)
+
+RÈGLES D'HYGIÈNE FONDAMENTALES
+-------------------------------
+1. Se laver les mains
+   Moments OBLIGATOIRES : avant de cuisiner, avant de manger, après les toilettes, après avoir changé un nourrisson, après avoir touché des ordures ou un animal, après avoir soigné un malade.
+   Durée minimale : 20 secondes avec du savon sous l'eau courante.
+   Sans eau courante : utiliser une solution hydro-alcoolique ou du savon avec de l'eau stockée.
+
+2. Traitement de l'eau domestique
+   - Faire bouillir l'eau 3 minutes minimum (ou 5 minutes en altitude)
+   - Ajouter 2 gouttes d'eau de Javel (5%) par litre d'eau et attendre 30 minutes
+   - Utiliser un filtre à eau céramique ou biosable
+   - Stocker l'eau traitée dans des récipients couverts propres
+
+3. Conservation des aliments
+   - Consommer les aliments cuits dans les 2 heures
+   - Couvrir systématiquement les aliments préparés
+   - Laver fruits et légumes à l'eau traitée avant consommation
+   - Méfiance pour les aliments vendus à même le sol sur les marchés
+
+4. Assainissement
+   - Utiliser les latrines, même simples
+   - Jeter les ordures dans des poubelles fermées
+   - Vider les poubelles régulièrement, surtout en saison des pluies
+   - Ne pas déverser d'eaux usées près des puits ou cours d'eau
+
+MÉNINGITE À MÉNINGOCOQUE
+-------------------------
+Le Burkina Faso fait partie de la "ceinture de la méningite africaine" et est régulièrement touché par des épidémies.
+
+SYMPTÔMES (URGENCE ABSOLUE)
+- Fièvre très élevée soudaine
+- Raideur de la nuque (impossibilité de mettre le menton sur la poitrine)
+- Maux de tête intenses
+- Vomissements en jet
+- Sensibilité à la lumière (photophobie)
+- Chez l'enfant : bombement de la fontanelle, pleurs inconsolables, raideur
+
+→ Ces signes = URGENCE MÉDICALE. Aller IMMÉDIATEMENT au CHU le plus proche ou appeler le 112.
+
+TRAITEMENT : antibiotiques intraveineux urgents (pénicilline G ou ceftriaxone)
+PRÉVENTION : vaccination antiméningococcique (disponible lors des campagnes nationales)
+
+NUMÉROS UTILES EN CAS D'ÉPIDÉMIE
+- SAMU / Urgences : 112
+- Direction Générale de la Santé Publique : +226 25 30 63 88
+- Signalement épidémie : contacter le district sanitaire le plus proche
